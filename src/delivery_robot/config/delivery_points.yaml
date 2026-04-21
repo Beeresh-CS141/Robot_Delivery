@@ -1,0 +1,30 @@
+delivery_node:
+  ros__parameters:
+    wait_seconds: 1
+    startup_wait_seconds: 2
+    odom_wait_timeout_seconds: 30
+    nav_server_timeout_seconds: 40
+    max_goal_retries: 4
+    retry_wait_seconds: 1
+    park_after_pickup_drop: false
+    route_csv: "house_a,house_b,house_c,house_d,house_e,house_f"
+    depot: [-0.03, -0.05, 0.0]
+    park: [0.0, -4.0, 0.0]
+    house_a: [10.0, 7.0, 90.0]
+    house_b: [-10.0, 7.0, 90.0]
+    house_c: [10.0, 0.0, 90.0]
+    house_d: [-10.0, 0.0, 90.0]
+    house_e: [10.0, -4.0, 90.0]
+    house_f: [-10.0, -4.0, 90.0]
+
+marker_node:
+  ros__parameters:
+    depot: [-0.03, -0.05, 0.0]
+    house_a: [10.0, 7.0, 90.0]
+    house_b: [-10.0, 7.0, 90.0]
+    house_c: [10.0, 0.0, 90.0]
+    house_d: [-10.0, 0.0, 90.0]
+    house_e: [10.0, -4.0, 90.0]
+    house_f: [-10.0, -4.0, 90.0]
+    marker_scale: 0.35
+    marker_z: 0.3

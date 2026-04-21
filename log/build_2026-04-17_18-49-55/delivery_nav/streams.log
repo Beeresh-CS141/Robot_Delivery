@@ -1,0 +1,30 @@
+[0.010s] Invoking command in '/home/beeresh/Downloads/delivery_ws/build/delivery_nav': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/beeresh/Downloads/delivery_ws/build/delivery_nav -- -j12 -l12
+[0.054s] [35m[1mConsolidate compiler generated dependencies of target delivery_node[0m
+[0.071s] [ 33%] Built target auto_explore_node
+[0.072s] [ 66%] Built target marker_node
+[0.075s] [ 83%] [32mBuilding CXX object CMakeFiles/delivery_node.dir/src/delivery_node.cpp.o[0m
+[7.132s] [100%] [32m[1mLinking CXX executable delivery_node[0m
+[7.508s] [100%] Built target delivery_node
+[7.521s] Invoked command in '/home/beeresh/Downloads/delivery_ws/build/delivery_nav' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/beeresh/Downloads/delivery_ws/build/delivery_nav -- -j12 -l12
+[7.535s] Invoking command in '/home/beeresh/Downloads/delivery_ws/build/delivery_nav': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/beeresh/Downloads/delivery_ws/build/delivery_nav
+[7.547s] -- Install configuration: ""
+[7.548s] -- Execute custom install script
+[7.549s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/lib/delivery_nav/delivery_node
+[7.549s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/lib/delivery_nav/marker_node
+[7.549s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/lib/delivery_nav/auto_explore_node
+[7.549s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/ament_index/resource_index/package_run_dependencies/delivery_nav
+[7.550s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/ament_index/resource_index/parent_prefix_path/delivery_nav
+[7.550s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/environment/ament_prefix_path.sh
+[7.550s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/environment/ament_prefix_path.dsv
+[7.550s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/environment/path.sh
+[7.550s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/environment/path.dsv
+[7.550s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/local_setup.bash
+[7.551s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/local_setup.sh
+[7.551s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/local_setup.zsh
+[7.551s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/local_setup.dsv
+[7.551s] -- Symlinking: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/package.dsv
+[7.565s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/ament_index/resource_index/packages/delivery_nav
+[7.565s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/cmake/delivery_navConfig.cmake
+[7.565s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/cmake/delivery_navConfig-version.cmake
+[7.565s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/package.xml
+[7.568s] Invoked command in '/home/beeresh/Downloads/delivery_ws/build/delivery_nav' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/beeresh/Downloads/delivery_ws/build/delivery_nav

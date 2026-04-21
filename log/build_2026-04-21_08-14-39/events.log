@@ -1,0 +1,496 @@
+[0.000000] (-) TimerEvent: {}
+[0.000262] (delivery_nav) JobQueued: {'identifier': 'delivery_nav', 'dependencies': OrderedDict()}
+[0.000374] (delivery_robot) JobQueued: {'identifier': 'delivery_robot', 'dependencies': OrderedDict([('delivery_nav', '/home/beeresh/Downloads/delivery_ws/install/delivery_nav')])}
+[0.000509] (delivery_nav) JobStarted: {'identifier': 'delivery_nav'}
+[0.018232] (delivery_nav) JobProgress: {'identifier': 'delivery_nav', 'progress': 'cmake'}
+[0.018357] (delivery_nav) JobProgress: {'identifier': 'delivery_nav', 'progress': 'build'}
+[0.018396] (delivery_nav) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/beeresh/Downloads/delivery_ws/build/delivery_nav', '--', '-j12', '-l12'], 'cwd': '/home/beeresh/Downloads/delivery_ws/build/delivery_nav', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'beeresh'), ('GIT_EDITOR', ':'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/beeresh'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.116.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1495'), ('SRN', 'PES1UG23CS141'), ('SYSTEMD_EXEC_PID', '1674'), ('IM_CONFIG_CHECK_ENV', '1'), ('GOROOT', '/usr/local/go'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '27267'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/beeresh/Downloads/delivery_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'beeresh'), ('JOURNAL_STREAM', '8:13904'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'beeresh'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '1'), ('HISTCONTROL', 'ignorespace'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/beeresh/blockchain/bin:/usr/local/go/bin:/home/beeresh/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/beeresh/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/home/beeresh/blockchain/bin:/usr/local/go/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/go/bin:/usr/local/go/bin'), ('SESSION_MANAGER', 'local/PES1UG23CS141:@/tmp/.ICE-unix/1640,unix/PES1UG23CS141:/tmp/.ICE-unix/1640'), ('INVOCATION_ID', 'a419f186296a4fc2b8da05d22f645960'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.7W32N3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-1c893ee2ab.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/home/beeresh/Downloads/delivery_ws/install/delivery_robot:/home/beeresh/Downloads/delivery_ws/install/delivery_nav:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('GOPATH', '/home/beeresh/blockchain'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:/usr/share/gazebo-11:/usr/share/gazebo-11:/usr/share/gazebo-11:'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/beeresh/Downloads/delivery_ws/build/delivery_nav'), ('GIT_MERGE_AUTOEDIT', 'no'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/beeresh/Downloads/delivery_ws/install/delivery_robot:/home/beeresh/Downloads/delivery_ws/install/delivery_nav:/opt/ros/humble')]), 'shell': False}
+[0.100936] (-) TimerEvent: {}
+[0.107576] (delivery_nav) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target delivery_node\x1b[0m\n'}
+[0.143108] (delivery_nav) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding CXX object CMakeFiles/delivery_node.dir/src/delivery_node.cpp.o\x1b[0m\n'}
+[0.201457] (-) TimerEvent: {}
+[0.301956] (-) TimerEvent: {}
+[0.402537] (-) TimerEvent: {}
+[0.503081] (-) TimerEvent: {}
+[0.603627] (-) TimerEvent: {}
+[0.706793] (-) TimerEvent: {}
+[0.807477] (-) TimerEvent: {}
+[0.908017] (-) TimerEvent: {}
+[1.010000] (-) TimerEvent: {}
+[1.110588] (-) TimerEvent: {}
+[1.211137] (-) TimerEvent: {}
+[1.311763] (-) TimerEvent: {}
+[1.412322] (-) TimerEvent: {}
+[1.513930] (-) TimerEvent: {}
+[1.614519] (-) TimerEvent: {}
+[1.719067] (-) TimerEvent: {}
+[1.822949] (-) TimerEvent: {}
+[1.923518] (-) TimerEvent: {}
+[2.024384] (-) TimerEvent: {}
+[2.124940] (-) TimerEvent: {}
+[2.225939] (-) TimerEvent: {}
+[2.326487] (-) TimerEvent: {}
+[2.427015] (-) TimerEvent: {}
+[2.529286] (-) TimerEvent: {}
+[2.629817] (-) TimerEvent: {}
+[2.730331] (-) TimerEvent: {}
+[2.831056] (-) TimerEvent: {}
+[2.932444] (-) TimerEvent: {}
+[3.032949] (-) TimerEvent: {}
+[3.133503] (-) TimerEvent: {}
+[3.236308] (-) TimerEvent: {}
+[3.336914] (-) TimerEvent: {}
+[3.437436] (-) TimerEvent: {}
+[3.539027] (-) TimerEvent: {}
+[3.639841] (-) TimerEvent: {}
+[3.740391] (-) TimerEvent: {}
+[3.844554] (-) TimerEvent: {}
+[3.947753] (-) TimerEvent: {}
+[4.048280] (-) TimerEvent: {}
+[4.148802] (-) TimerEvent: {}
+[4.249355] (-) TimerEvent: {}
+[4.350090] (-) TimerEvent: {}
+[4.454947] (-) TimerEvent: {}
+[4.555722] (-) TimerEvent: {}
+[4.656261] (-) TimerEvent: {}
+[4.759860] (-) TimerEvent: {}
+[4.860951] (-) TimerEvent: {}
+[4.961638] (-) TimerEvent: {}
+[5.062173] (-) TimerEvent: {}
+[5.167945] (-) TimerEvent: {}
+[5.268530] (-) TimerEvent: {}
+[5.369086] (-) TimerEvent: {}
+[5.469590] (-) TimerEvent: {}
+[5.570688] (-) TimerEvent: {}
+[5.671950] (-) TimerEvent: {}
+[5.772458] (-) TimerEvent: {}
+[5.876455] (-) TimerEvent: {}
+[5.977003] (-) TimerEvent: {}
+[6.077497] (-) TimerEvent: {}
+[6.180934] (-) TimerEvent: {}
+[6.281435] (-) TimerEvent: {}
+[6.381935] (-) TimerEvent: {}
+[6.484278] (-) TimerEvent: {}
+[6.585931] (-) TimerEvent: {}
+[6.686409] (-) TimerEvent: {}
+[6.786947] (-) TimerEvent: {}
+[6.887583] (-) TimerEvent: {}
+[6.987939] (-) TimerEvent: {}
+[7.088356] (-) TimerEvent: {}
+[7.188925] (-) TimerEvent: {}
+[7.289380] (-) TimerEvent: {}
+[7.389809] (-) TimerEvent: {}
+[7.492534] (-) TimerEvent: {}
+[7.594162] (-) TimerEvent: {}
+[7.694724] (-) TimerEvent: {}
+[7.796820] (-) TimerEvent: {}
+[7.897424] (-) TimerEvent: {}
+[7.997960] (-) TimerEvent: {}
+[8.102056] (-) TimerEvent: {}
+[8.202594] (-) TimerEvent: {}
+[8.303134] (-) TimerEvent: {}
+[8.403637] (-) TimerEvent: {}
+[8.504225] (-) TimerEvent: {}
+[8.607958] (-) TimerEvent: {}
+[8.708532] (-) TimerEvent: {}
+[8.809263] (-) TimerEvent: {}
+[8.916173] (-) TimerEvent: {}
+[9.016747] (-) TimerEvent: {}
+[9.117323] (-) TimerEvent: {}
+[9.221212] (-) TimerEvent: {}
+[9.321768] (-) TimerEvent: {}
+[9.425929] (-) TimerEvent: {}
+[9.526413] (-) TimerEvent: {}
+[9.627011] (-) TimerEvent: {}
+[9.728558] (-) TimerEvent: {}
+[9.830541] (-) TimerEvent: {}
+[9.932806] (-) TimerEvent: {}
+[10.033358] (-) TimerEvent: {}
+[10.133843] (-) TimerEvent: {}
+[10.234394] (-) TimerEvent: {}
+[10.340929] (-) TimerEvent: {}
+[10.441430] (-) TimerEvent: {}
+[10.541961] (-) TimerEvent: {}
+[10.645938] (-) TimerEvent: {}
+[10.746486] (-) TimerEvent: {}
+[10.847091] (-) TimerEvent: {}
+[10.947655] (-) TimerEvent: {}
+[11.050944] (-) TimerEvent: {}
+[11.151525] (-) TimerEvent: {}
+[11.253046] (-) TimerEvent: {}
+[11.353639] (-) TimerEvent: {}
+[11.454182] (-) TimerEvent: {}
+[11.555947] (-) TimerEvent: {}
+[11.656460] (-) TimerEvent: {}
+[11.756937] (-) TimerEvent: {}
+[11.857401] (-) TimerEvent: {}
+[11.959928] (-) TimerEvent: {}
+[12.060461] (-) TimerEvent: {}
+[12.164999] (-) TimerEvent: {}
+[12.265574] (-) TimerEvent: {}
+[12.366673] (-) TimerEvent: {}
+[12.470413] (-) TimerEvent: {}
+[12.570939] (-) TimerEvent: {}
+[12.672961] (-) TimerEvent: {}
+[12.773466] (-) TimerEvent: {}
+[12.874019] (-) TimerEvent: {}
+[12.974588] (-) TimerEvent: {}
+[13.075150] (-) TimerEvent: {}
+[13.175667] (-) TimerEvent: {}
+[13.279540] (-) TimerEvent: {}
+[13.380114] (-) TimerEvent: {}
+[13.480685] (-) TimerEvent: {}
+[13.582927] (-) TimerEvent: {}
+[13.683791] (-) TimerEvent: {}
+[13.787076] (-) TimerEvent: {}
+[13.887594] (-) TimerEvent: {}
+[13.988581] (-) TimerEvent: {}
+[14.089278] (-) TimerEvent: {}
+[14.192947] (-) TimerEvent: {}
+[14.293468] (-) TimerEvent: {}
+[14.394440] (-) TimerEvent: {}
+[14.496774] (-) TimerEvent: {}
+[14.597354] (-) TimerEvent: {}
+[14.697922] (-) TimerEvent: {}
+[14.800974] (-) TimerEvent: {}
+[14.901487] (-) TimerEvent: {}
+[15.002886] (-) TimerEvent: {}
+[15.103421] (-) TimerEvent: {}
+[15.203934] (-) TimerEvent: {}
+[15.304435] (-) TimerEvent: {}
+[15.406607] (-) TimerEvent: {}
+[15.507142] (-) TimerEvent: {}
+[15.608557] (-) TimerEvent: {}
+[15.709094] (-) TimerEvent: {}
+[15.809593] (-) TimerEvent: {}
+[15.912963] (-) TimerEvent: {}
+[16.013596] (-) TimerEvent: {}
+[16.115067] (-) TimerEvent: {}
+[16.215722] (-) TimerEvent: {}
+[16.316977] (-) TimerEvent: {}
+[16.417638] (-) TimerEvent: {}
+[16.518648] (-) TimerEvent: {}
+[16.619676] (-) TimerEvent: {}
+[16.724939] (-) TimerEvent: {}
+[16.825460] (-) TimerEvent: {}
+[16.925955] (-) TimerEvent: {}
+[17.028937] (-) TimerEvent: {}
+[17.129480] (-) TimerEvent: {}
+[17.230052] (-) TimerEvent: {}
+[17.331793] (-) TimerEvent: {}
+[17.432895] (-) TimerEvent: {}
+[17.534408] (-) TimerEvent: {}
+[17.637133] (-) TimerEvent: {}
+[17.740373] (-) TimerEvent: {}
+[17.841061] (-) TimerEvent: {}
+[17.941606] (-) TimerEvent: {}
+[18.042162] (-) TimerEvent: {}
+[18.142650] (-) TimerEvent: {}
+[18.245961] (-) TimerEvent: {}
+[18.346466] (-) TimerEvent: {}
+[18.447867] (-) TimerEvent: {}
+[18.548441] (-) TimerEvent: {}
+[18.648974] (-) TimerEvent: {}
+[18.749492] (-) TimerEvent: {}
+[18.850216] (-) TimerEvent: {}
+[18.950664] (-) TimerEvent: {}
+[19.051078] (-) TimerEvent: {}
+[19.151695] (-) TimerEvent: {}
+[19.252298] (-) TimerEvent: {}
+[19.352861] (-) TimerEvent: {}
+[19.454206] (-) TimerEvent: {}
+[19.556943] (-) TimerEvent: {}
+[19.657485] (-) TimerEvent: {}
+[19.758034] (-) TimerEvent: {}
+[19.858547] (-) TimerEvent: {}
+[19.959109] (-) TimerEvent: {}
+[20.062943] (-) TimerEvent: {}
+[20.163460] (-) TimerEvent: {}
+[20.264046] (-) TimerEvent: {}
+[20.364593] (-) TimerEvent: {}
+[20.465199] (-) TimerEvent: {}
+[20.566507] (-) TimerEvent: {}
+[20.668100] (-) TimerEvent: {}
+[20.689168] (delivery_nav) StdoutLine: {'line': b'[ 25%] \x1b[32m\x1b[1mLinking CXX executable delivery_node\x1b[0m\n'}
+[20.772031] (-) TimerEvent: {}
+[20.872561] (-) TimerEvent: {}
+[20.973078] (-) TimerEvent: {}
+[21.074377] (-) TimerEvent: {}
+[21.174959] (-) TimerEvent: {}
+[21.276017] (-) TimerEvent: {}
+[21.376604] (-) TimerEvent: {}
+[21.478334] (-) TimerEvent: {}
+[21.578901] (-) TimerEvent: {}
+[21.679401] (-) TimerEvent: {}
+[21.779942] (-) TimerEvent: {}
+[21.791346] (delivery_nav) StdoutLine: {'line': b'[ 25%] Built target delivery_node\n'}
+[21.847043] (delivery_nav) StdoutLine: {'line': b'[ 50%] Built target parcel_node\n'}
+[21.880135] (-) TimerEvent: {}
+[21.909938] (delivery_nav) StdoutLine: {'line': b'[ 75%] Built target auto_explore_node\n'}
+[21.962950] (delivery_nav) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding CXX object CMakeFiles/marker_node.dir/src/marker_node.cpp.o\x1b[0m\n'}
+[21.980343] (-) TimerEvent: {}
+[22.082939] (-) TimerEvent: {}
+[22.183463] (-) TimerEvent: {}
+[22.284018] (-) TimerEvent: {}
+[22.384531] (-) TimerEvent: {}
+[22.485488] (-) TimerEvent: {}
+[22.587231] (-) TimerEvent: {}
+[22.687740] (-) TimerEvent: {}
+[22.788390] (-) TimerEvent: {}
+[22.888804] (-) TimerEvent: {}
+[22.994062] (-) TimerEvent: {}
+[23.095684] (-) TimerEvent: {}
+[23.196259] (-) TimerEvent: {}
+[23.296805] (-) TimerEvent: {}
+[23.399091] (-) TimerEvent: {}
+[23.499649] (-) TimerEvent: {}
+[23.600541] (-) TimerEvent: {}
+[23.702424] (-) TimerEvent: {}
+[23.803137] (-) TimerEvent: {}
+[23.903623] (-) TimerEvent: {}
+[24.004583] (-) TimerEvent: {}
+[24.105120] (-) TimerEvent: {}
+[24.207036] (-) TimerEvent: {}
+[24.307561] (-) TimerEvent: {}
+[24.408075] (-) TimerEvent: {}
+[24.508660] (-) TimerEvent: {}
+[24.612953] (-) TimerEvent: {}
+[24.713563] (-) TimerEvent: {}
+[24.814097] (-) TimerEvent: {}
+[24.915582] (-) TimerEvent: {}
+[25.015976] (-) TimerEvent: {}
+[25.116402] (-) TimerEvent: {}
+[25.217000] (-) TimerEvent: {}
+[25.318158] (-) TimerEvent: {}
+[25.418809] (-) TimerEvent: {}
+[25.519324] (-) TimerEvent: {}
+[25.619880] (-) TimerEvent: {}
+[25.722006] (-) TimerEvent: {}
+[25.822486] (-) TimerEvent: {}
+[25.923113] (-) TimerEvent: {}
+[26.023925] (-) TimerEvent: {}
+[26.124435] (-) TimerEvent: {}
+[26.225304] (-) TimerEvent: {}
+[26.325792] (-) TimerEvent: {}
+[26.426356] (-) TimerEvent: {}
+[26.526943] (-) TimerEvent: {}
+[26.627899] (-) TimerEvent: {}
+[26.728485] (-) TimerEvent: {}
+[26.834944] (-) TimerEvent: {}
+[26.935459] (-) TimerEvent: {}
+[27.035957] (-) TimerEvent: {}
+[27.136476] (-) TimerEvent: {}
+[27.236929] (-) TimerEvent: {}
+[27.337381] (-) TimerEvent: {}
+[27.438189] (-) TimerEvent: {}
+[27.539333] (-) TimerEvent: {}
+[27.645019] (-) TimerEvent: {}
+[27.745564] (-) TimerEvent: {}
+[27.846153] (-) TimerEvent: {}
+[27.946652] (-) TimerEvent: {}
+[28.047245] (-) TimerEvent: {}
+[28.147749] (-) TimerEvent: {}
+[28.248249] (-) TimerEvent: {}
+[28.348929] (-) TimerEvent: {}
+[28.449405] (-) TimerEvent: {}
+[28.549952] (-) TimerEvent: {}
+[28.650479] (-) TimerEvent: {}
+[28.751655] (-) TimerEvent: {}
+[28.852322] (-) TimerEvent: {}
+[28.953960] (-) TimerEvent: {}
+[29.055928] (-) TimerEvent: {}
+[29.156428] (-) TimerEvent: {}
+[29.256945] (-) TimerEvent: {}
+[29.357498] (-) TimerEvent: {}
+[29.458291] (-) TimerEvent: {}
+[29.558692] (-) TimerEvent: {}
+[29.659938] (-) TimerEvent: {}
+[29.760452] (-) TimerEvent: {}
+[29.861280] (-) TimerEvent: {}
+[29.964101] (-) TimerEvent: {}
+[30.064649] (-) TimerEvent: {}
+[30.165172] (-) TimerEvent: {}
+[30.265671] (-) TimerEvent: {}
+[30.366225] (-) TimerEvent: {}
+[30.466766] (-) TimerEvent: {}
+[30.570396] (-) TimerEvent: {}
+[30.671248] (-) TimerEvent: {}
+[30.772553] (-) TimerEvent: {}
+[30.876070] (-) TimerEvent: {}
+[30.976659] (-) TimerEvent: {}
+[31.077324] (-) TimerEvent: {}
+[31.177983] (-) TimerEvent: {}
+[31.278625] (-) TimerEvent: {}
+[31.379239] (-) TimerEvent: {}
+[31.479796] (-) TimerEvent: {}
+[31.580922] (-) TimerEvent: {}
+[31.681415] (-) TimerEvent: {}
+[31.785936] (-) TimerEvent: {}
+[31.886476] (-) TimerEvent: {}
+[31.987142] (-) TimerEvent: {}
+[32.090674] (-) TimerEvent: {}
+[32.191261] (-) TimerEvent: {}
+[32.291979] (-) TimerEvent: {}
+[32.392544] (-) TimerEvent: {}
+[32.493132] (-) TimerEvent: {}
+[32.594022] (-) TimerEvent: {}
+[32.696183] (-) TimerEvent: {}
+[32.797796] (-) TimerEvent: {}
+[32.899939] (-) TimerEvent: {}
+[33.000470] (-) TimerEvent: {}
+[33.102712] (-) TimerEvent: {}
+[33.203314] (-) TimerEvent: {}
+[33.303823] (-) TimerEvent: {}
+[33.404425] (-) TimerEvent: {}
+[33.505811] (-) TimerEvent: {}
+[33.606341] (-) TimerEvent: {}
+[33.706898] (-) TimerEvent: {}
+[33.807647] (-) TimerEvent: {}
+[33.913941] (-) TimerEvent: {}
+[34.014439] (-) TimerEvent: {}
+[34.114953] (-) TimerEvent: {}
+[34.215492] (-) TimerEvent: {}
+[34.315970] (-) TimerEvent: {}
+[34.417347] (-) TimerEvent: {}
+[34.519128] (-) TimerEvent: {}
+[34.619692] (-) TimerEvent: {}
+[34.720308] (-) TimerEvent: {}
+[34.821384] (-) TimerEvent: {}
+[34.923920] (-) TimerEvent: {}
+[35.025366] (-) TimerEvent: {}
+[35.125907] (-) TimerEvent: {}
+[35.228219] (-) TimerEvent: {}
+[35.328736] (-) TimerEvent: {}
+[35.429283] (-) TimerEvent: {}
+[35.529798] (-) TimerEvent: {}
+[35.630525] (-) TimerEvent: {}
+[35.731031] (-) TimerEvent: {}
+[35.831547] (-) TimerEvent: {}
+[35.932138] (-) TimerEvent: {}
+[36.032635] (-) TimerEvent: {}
+[36.133205] (-) TimerEvent: {}
+[36.236285] (-) TimerEvent: {}
+[36.336863] (-) TimerEvent: {}
+[36.437439] (-) TimerEvent: {}
+[36.541021] (-) TimerEvent: {}
+[36.641599] (-) TimerEvent: {}
+[36.746960] (-) TimerEvent: {}
+[36.847513] (-) TimerEvent: {}
+[36.948126] (-) TimerEvent: {}
+[37.048845] (-) TimerEvent: {}
+[37.149350] (-) TimerEvent: {}
+[37.250243] (-) TimerEvent: {}
+[37.351689] (-) TimerEvent: {}
+[37.452285] (-) TimerEvent: {}
+[37.552940] (-) TimerEvent: {}
+[37.654936] (-) TimerEvent: {}
+[37.755486] (-) TimerEvent: {}
+[37.856100] (-) TimerEvent: {}
+[37.956952] (-) TimerEvent: {}
+[38.057483] (-) TimerEvent: {}
+[38.158901] (-) TimerEvent: {}
+[38.259505] (-) TimerEvent: {}
+[38.359917] (-) TimerEvent: {}
+[38.460397] (-) TimerEvent: {}
+[38.560891] (-) TimerEvent: {}
+[38.664944] (-) TimerEvent: {}
+[38.765539] (-) TimerEvent: {}
+[38.865996] (-) TimerEvent: {}
+[38.966474] (-) TimerEvent: {}
+[39.066937] (-) TimerEvent: {}
+[39.167419] (-) TimerEvent: {}
+[39.267948] (-) TimerEvent: {}
+[39.370327] (-) TimerEvent: {}
+[39.470790] (-) TimerEvent: {}
+[39.571932] (-) TimerEvent: {}
+[39.672454] (-) TimerEvent: {}
+[39.772904] (-) TimerEvent: {}
+[39.873437] (-) TimerEvent: {}
+[39.973860] (-) TimerEvent: {}
+[40.077143] (-) TimerEvent: {}
+[40.177854] (-) TimerEvent: {}
+[40.210330] (delivery_nav) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable marker_node\x1b[0m\n'}
+[40.277998] (-) TimerEvent: {}
+[40.378784] (-) TimerEvent: {}
+[40.479412] (-) TimerEvent: {}
+[40.580150] (-) TimerEvent: {}
+[40.680673] (-) TimerEvent: {}
+[40.781173] (-) TimerEvent: {}
+[40.881608] (-) TimerEvent: {}
+[40.982131] (-) TimerEvent: {}
+[41.082663] (-) TimerEvent: {}
+[41.184779] (-) TimerEvent: {}
+[41.186454] (delivery_nav) StdoutLine: {'line': b'[100%] Built target marker_node\n'}
+[41.213759] (delivery_nav) CommandEnded: {'returncode': 0}
+[41.219109] (delivery_nav) JobProgress: {'identifier': 'delivery_nav', 'progress': 'install'}
+[41.240340] (delivery_nav) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/beeresh/Downloads/delivery_ws/build/delivery_nav'], 'cwd': '/home/beeresh/Downloads/delivery_ws/build/delivery_nav', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'beeresh'), ('GIT_EDITOR', ':'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/beeresh'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.116.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1495'), ('SRN', 'PES1UG23CS141'), ('SYSTEMD_EXEC_PID', '1674'), ('IM_CONFIG_CHECK_ENV', '1'), ('GOROOT', '/usr/local/go'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '27267'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/beeresh/Downloads/delivery_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'beeresh'), ('JOURNAL_STREAM', '8:13904'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'beeresh'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '1'), ('HISTCONTROL', 'ignorespace'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/beeresh/blockchain/bin:/usr/local/go/bin:/home/beeresh/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/beeresh/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/home/beeresh/blockchain/bin:/usr/local/go/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/go/bin:/usr/local/go/bin'), ('SESSION_MANAGER', 'local/PES1UG23CS141:@/tmp/.ICE-unix/1640,unix/PES1UG23CS141:/tmp/.ICE-unix/1640'), ('INVOCATION_ID', 'a419f186296a4fc2b8da05d22f645960'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.7W32N3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-1c893ee2ab.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/home/beeresh/Downloads/delivery_ws/install/delivery_robot:/home/beeresh/Downloads/delivery_ws/install/delivery_nav:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('GOPATH', '/home/beeresh/blockchain'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:/usr/share/gazebo-11:/usr/share/gazebo-11:/usr/share/gazebo-11:'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/beeresh/Downloads/delivery_ws/build/delivery_nav'), ('GIT_MERGE_AUTOEDIT', 'no'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/beeresh/Downloads/delivery_ws/install/delivery_robot:/home/beeresh/Downloads/delivery_ws/install/delivery_nav:/opt/ros/humble')]), 'shell': False}
+[41.262282] (delivery_nav) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[41.262881] (delivery_nav) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[41.263383] (delivery_nav) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/lib/delivery_nav/delivery_node\n'}
+[41.263736] (delivery_nav) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/lib/delivery_nav/marker_node\n'}
+[41.264028] (delivery_nav) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/lib/delivery_nav/auto_explore_node\n'}
+[41.267944] (delivery_nav) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/lib/delivery_nav/parcel_node\n'}
+[41.268494] (delivery_nav) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/ament_index/resource_index/package_run_dependencies/delivery_nav\n'}
+[41.268604] (delivery_nav) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/ament_index/resource_index/parent_prefix_path/delivery_nav\n'}
+[41.268738] (delivery_nav) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/environment/ament_prefix_path.sh\n'}
+[41.268806] (delivery_nav) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/environment/ament_prefix_path.dsv\n'}
+[41.268897] (delivery_nav) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/environment/path.sh\n'}
+[41.268963] (delivery_nav) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/environment/path.dsv\n'}
+[41.269032] (delivery_nav) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/local_setup.bash\n'}
+[41.269101] (delivery_nav) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/local_setup.sh\n'}
+[41.269173] (delivery_nav) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/local_setup.zsh\n'}
+[41.269331] (delivery_nav) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/local_setup.dsv\n'}
+[41.269470] (delivery_nav) StdoutLine: {'line': b'-- Symlinking: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/package.dsv\n'}
+[41.286299] (-) TimerEvent: {}
+[41.298574] (delivery_nav) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/ament_index/resource_index/packages/delivery_nav\n'}
+[41.299623] (delivery_nav) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/cmake/delivery_navConfig.cmake\n'}
+[41.299988] (delivery_nav) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/cmake/delivery_navConfig-version.cmake\n'}
+[41.300239] (delivery_nav) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_nav/share/delivery_nav/package.xml\n'}
+[41.306228] (delivery_nav) CommandEnded: {'returncode': 0}
+[41.353179] (delivery_nav) JobEnded: {'identifier': 'delivery_nav', 'rc': 0}
+[41.356123] (delivery_robot) JobStarted: {'identifier': 'delivery_robot'}
+[41.374495] (delivery_robot) JobProgress: {'identifier': 'delivery_robot', 'progress': 'cmake'}
+[41.375640] (delivery_robot) JobProgress: {'identifier': 'delivery_robot', 'progress': 'build'}
+[41.376608] (delivery_robot) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/beeresh/Downloads/delivery_ws/build/delivery_robot', '--', '-j12', '-l12'], 'cwd': '/home/beeresh/Downloads/delivery_ws/build/delivery_robot', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'beeresh'), ('GIT_EDITOR', ':'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/beeresh'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.116.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1495'), ('SRN', 'PES1UG23CS141'), ('SYSTEMD_EXEC_PID', '1674'), ('IM_CONFIG_CHECK_ENV', '1'), ('GOROOT', '/usr/local/go'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '27267'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/beeresh/Downloads/delivery_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'beeresh'), ('JOURNAL_STREAM', '8:13904'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'beeresh'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '1'), ('HISTCONTROL', 'ignorespace'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/beeresh/blockchain/bin:/usr/local/go/bin:/home/beeresh/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/beeresh/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/home/beeresh/blockchain/bin:/usr/local/go/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/go/bin:/usr/local/go/bin'), ('SESSION_MANAGER', 'local/PES1UG23CS141:@/tmp/.ICE-unix/1640,unix/PES1UG23CS141:/tmp/.ICE-unix/1640'), ('INVOCATION_ID', 'a419f186296a4fc2b8da05d22f645960'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.7W32N3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-1c893ee2ab.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/home/beeresh/Downloads/delivery_ws/install/delivery_robot:/home/beeresh/Downloads/delivery_ws/install/delivery_nav:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('GOPATH', '/home/beeresh/blockchain'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:/usr/share/gazebo-11:/usr/share/gazebo-11:/usr/share/gazebo-11:'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/beeresh/Downloads/delivery_ws/build/delivery_robot'), ('GIT_MERGE_AUTOEDIT', 'no'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/beeresh/Downloads/delivery_ws/install/delivery_nav:/home/beeresh/Downloads/delivery_ws/install/delivery_robot:/opt/ros/humble')]), 'shell': False}
+[41.386428] (-) TimerEvent: {}
+[41.463570] (delivery_robot) CommandEnded: {'returncode': 0}
+[41.467028] (delivery_robot) JobProgress: {'identifier': 'delivery_robot', 'progress': 'install'}
+[41.468229] (delivery_robot) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/beeresh/Downloads/delivery_ws/build/delivery_robot'], 'cwd': '/home/beeresh/Downloads/delivery_ws/build/delivery_robot', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'beeresh'), ('GIT_EDITOR', ':'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/beeresh'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.116.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1495'), ('SRN', 'PES1UG23CS141'), ('SYSTEMD_EXEC_PID', '1674'), ('IM_CONFIG_CHECK_ENV', '1'), ('GOROOT', '/usr/local/go'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '27267'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/beeresh/Downloads/delivery_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'beeresh'), ('JOURNAL_STREAM', '8:13904'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'beeresh'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '1'), ('HISTCONTROL', 'ignorespace'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/beeresh/blockchain/bin:/usr/local/go/bin:/home/beeresh/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/beeresh/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/home/beeresh/blockchain/bin:/usr/local/go/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/go/bin:/usr/local/go/bin'), ('SESSION_MANAGER', 'local/PES1UG23CS141:@/tmp/.ICE-unix/1640,unix/PES1UG23CS141:/tmp/.ICE-unix/1640'), ('INVOCATION_ID', 'a419f186296a4fc2b8da05d22f645960'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.7W32N3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-1c893ee2ab.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/home/beeresh/Downloads/delivery_ws/install/delivery_robot:/home/beeresh/Downloads/delivery_ws/install/delivery_nav:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('GOPATH', '/home/beeresh/blockchain'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:/usr/share/gazebo-11:/usr/share/gazebo-11:/usr/share/gazebo-11:'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/beeresh/Downloads/delivery_ws/build/delivery_robot'), ('GIT_MERGE_AUTOEDIT', 'no'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/beeresh/Downloads/delivery_ws/install/delivery_nav:/home/beeresh/Downloads/delivery_ws/install/delivery_robot:/opt/ros/humble')]), 'shell': False}
+[41.482098] (delivery_robot) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[41.482664] (delivery_robot) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[41.483040] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/urdf/robot.urdf.xacro\n'}
+[41.483275] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/worlds/neighborhood.world\n'}
+[41.483460] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/maps/neighborhood.pgm\n'}
+[41.484126] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/maps/neighborhood.yaml\n'}
+[41.484353] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/maps/neighborhood_v2.pgm\n'}
+[41.484538] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/maps/neighborhood_v2.yaml\n'}
+[41.484698] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/config/delivery_points.yaml\n'}
+[41.484869] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/config/nav2_params.yaml\n'}
+[41.487015] (-) TimerEvent: {}
+[41.487952] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/config/slam_params.yaml\n'}
+[41.488243] (delivery_robot) StdoutLine: {'line': b'-- Symlinking: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/launch/__pycache__/delivery.launch.cpython-310.pyc\n'}
+[41.510699] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/launch/__pycache__/navigation.launch.cpython-310.pyc\n'}
+[41.511370] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/launch/__pycache__/slam.launch.cpython-310.pyc\n'}
+[41.511517] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/launch/delivery.launch.py\n'}
+[41.511720] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/launch/navigation.launch.py\n'}
+[41.511902] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/launch/slam.launch.py\n'}
+[41.512352] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/rviz/delivery_gazebo_like.rviz\n'}
+[41.512598] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/rviz/landmarks_only.rviz\n'}
+[41.513084] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/ament_index/resource_index/package_run_dependencies/delivery_robot\n'}
+[41.513469] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/ament_index/resource_index/parent_prefix_path/delivery_robot\n'}
+[41.513844] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/environment/ament_prefix_path.sh\n'}
+[41.514156] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/environment/ament_prefix_path.dsv\n'}
+[41.514491] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/environment/path.sh\n'}
+[41.514910] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/environment/path.dsv\n'}
+[41.515193] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/local_setup.bash\n'}
+[41.515517] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/local_setup.sh\n'}
+[41.515979] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/local_setup.zsh\n'}
+[41.516252] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/local_setup.dsv\n'}
+[41.516481] (delivery_robot) StdoutLine: {'line': b'-- Symlinking: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/package.dsv\n'}
+[41.537852] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/ament_index/resource_index/packages/delivery_robot\n'}
+[41.538208] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/cmake/delivery_robotConfig.cmake\n'}
+[41.538364] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/cmake/delivery_robotConfig-version.cmake\n'}
+[41.538672] (delivery_robot) StdoutLine: {'line': b'-- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/package.xml\n'}
+[41.541261] (delivery_robot) CommandEnded: {'returncode': 0}
+[41.578882] (delivery_robot) JobEnded: {'identifier': 'delivery_robot', 'rc': 0}
+[41.580024] (-) EventReactorShutdown: {}

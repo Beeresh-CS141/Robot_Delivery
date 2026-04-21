@@ -1,0 +1,1 @@
+/home/beeresh/Downloads/delivery_ws/build/delivery_nav/ament_cmake_environment_hooks/local_setup.zsh

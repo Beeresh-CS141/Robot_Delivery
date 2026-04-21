@@ -1,0 +1,38 @@
+[0.017s] Invoking command in '/home/beeresh/Downloads/delivery_ws/build/delivery_robot': CMAKE_PREFIX_PATH=/home/beeresh/Downloads/delivery_ws/install/delivery_nav:/home/beeresh/Downloads/delivery_ws/install/delivery_robot:/opt/ros/humble /usr/bin/cmake --build /home/beeresh/Downloads/delivery_ws/build/delivery_robot -- -j12 -l12
+[0.116s] Invoked command in '/home/beeresh/Downloads/delivery_ws/build/delivery_robot' returned '0': CMAKE_PREFIX_PATH=/home/beeresh/Downloads/delivery_ws/install/delivery_nav:/home/beeresh/Downloads/delivery_ws/install/delivery_robot:/opt/ros/humble /usr/bin/cmake --build /home/beeresh/Downloads/delivery_ws/build/delivery_robot -- -j12 -l12
+[0.121s] Invoking command in '/home/beeresh/Downloads/delivery_ws/build/delivery_robot': CMAKE_PREFIX_PATH=/home/beeresh/Downloads/delivery_ws/install/delivery_nav:/home/beeresh/Downloads/delivery_ws/install/delivery_robot:/opt/ros/humble /usr/bin/cmake --install /home/beeresh/Downloads/delivery_ws/build/delivery_robot
+[0.131s] -- Install configuration: ""
+[0.140s] -- Execute custom install script
+[0.141s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/urdf/robot.urdf.xacro
+[0.141s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/worlds/neighborhood.world
+[0.141s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/maps/neighborhood.pgm
+[0.142s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/maps/neighborhood.yaml
+[0.142s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/maps/neighborhood_v2.pgm
+[0.142s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/maps/neighborhood_v2.yaml
+[0.142s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/config/delivery_points.yaml
+[0.142s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/config/nav2_params.yaml
+[0.143s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/config/slam_params.yaml
+[0.143s] -- Symlinking: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/launch/__pycache__/delivery.launch.cpython-310.pyc
+[0.155s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/launch/__pycache__/navigation.launch.cpython-310.pyc
+[0.155s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/launch/__pycache__/slam.launch.cpython-310.pyc
+[0.156s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/launch/delivery.launch.py
+[0.156s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/launch/navigation.launch.py
+[0.156s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/launch/slam.launch.py
+[0.156s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/rviz/delivery_gazebo_like.rviz
+[0.156s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/rviz/landmarks_only.rviz
+[0.157s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/ament_index/resource_index/package_run_dependencies/delivery_robot
+[0.157s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/ament_index/resource_index/parent_prefix_path/delivery_robot
+[0.158s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/environment/ament_prefix_path.sh
+[0.158s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/environment/ament_prefix_path.dsv
+[0.159s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/environment/path.sh
+[0.159s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/environment/path.dsv
+[0.159s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/local_setup.bash
+[0.160s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/local_setup.sh
+[0.160s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/local_setup.zsh
+[0.160s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/local_setup.dsv
+[0.160s] -- Symlinking: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/package.dsv
+[0.185s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/ament_index/resource_index/packages/delivery_robot
+[0.185s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/cmake/delivery_robotConfig.cmake
+[0.185s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/cmake/delivery_robotConfig-version.cmake
+[0.186s] -- Up-to-date symlink: /home/beeresh/Downloads/delivery_ws/install/delivery_robot/share/delivery_robot/package.xml
+[0.191s] Invoked command in '/home/beeresh/Downloads/delivery_ws/build/delivery_robot' returned '0': CMAKE_PREFIX_PATH=/home/beeresh/Downloads/delivery_ws/install/delivery_nav:/home/beeresh/Downloads/delivery_ws/install/delivery_robot:/opt/ros/humble /usr/bin/cmake --install /home/beeresh/Downloads/delivery_ws/build/delivery_robot

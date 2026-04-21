@@ -1,0 +1,595 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <world name="neighborhood_realistic">
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+    <include>
+      <uri>model://sun</uri>
+    </include>
+
+    <!-- Grass field patch -->
+    <model name="field_patch">
+      <static>true</static>
+      <pose>0 4 0 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <pose>0 0 0.01 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>38 30 0.02</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <pose>0 0 0.01 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>38 30 0.02</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.20 0.36 0.18 1</ambient>
+            <diffuse>0.26 0.48 0.24 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Roads -->
+    <model name="road_north">
+      <static>true</static>
+      <pose>0 8 0 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <pose>0 0 0.02 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>34 4 0.04</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <pose>0 0 0.02 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>34 4 0.04</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.10 0.10 0.10 1</ambient>
+            <diffuse>0.15 0.15 0.15 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="road_south">
+      <static>true</static>
+      <pose>0 0 0 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <pose>0 0 0.02 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>34 4 0.04</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <pose>0 0 0.02 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>34 4 0.04</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.10 0.10 0.10 1</ambient>
+            <diffuse>0.15 0.15 0.15 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="road_vertical">
+      <static>true</static>
+      <pose>0 4 0 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <pose>0 0 0.02 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>4 24 0.04</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <pose>0 0 0.02 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>4 24 0.04</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.10 0.10 0.10 1</ambient>
+            <diffuse>0.15 0.15 0.15 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="road_west_vertical">
+      <static>true</static>
+      <pose>-10 4 0 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <pose>0 0 0.02 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>4 24 0.04</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <pose>0 0 0.02 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>4 24 0.04</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.10 0.10 0.10 1</ambient>
+            <diffuse>0.15 0.15 0.15 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="road_east_vertical">
+      <static>true</static>
+      <pose>10 4 0 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <pose>0 0 0.02 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>4 24 0.04</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <pose>0 0 0.02 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>4 24 0.04</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.10 0.10 0.10 1</ambient>
+            <diffuse>0.15 0.15 0.15 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="road_lower">
+      <static>true</static>
+      <pose>0 -4 0 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <pose>0 0 0.02 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>34 4 0.04</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <pose>0 0 0.02 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>34 4 0.04</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.10 0.10 0.10 1</ambient>
+            <diffuse>0.15 0.15 0.15 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- lane markers -->
+    <model name="lane_marking_north">
+      <static>true</static>
+      <pose>0 8 0 0 0 0</pose>
+      <link name="link">
+        <visual name="dash1">
+          <pose>-10 0 0.04 0 0 0</pose>
+          <geometry><box><size>2.5 0.15 0.02</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient></material>
+        </visual>
+        <visual name="dash2">
+          <pose>-4 0 0.04 0 0 0</pose>
+          <geometry><box><size>2.5 0.15 0.02</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient></material>
+        </visual>
+        <visual name="dash3">
+          <pose>2 0 0.04 0 0 0</pose>
+          <geometry><box><size>2.5 0.15 0.02</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient></material>
+        </visual>
+        <visual name="dash4">
+          <pose>8 0 0.04 0 0 0</pose>
+          <geometry><box><size>2.5 0.15 0.02</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Realistic house A -->
+    <model name="house_A">
+      <static>true</static>
+      <pose>10 11 0 0 0 0</pose>
+      <link name="link">
+        <collision name="base_collision">
+          <pose>0 0 1.4 0 0 0</pose>
+          <geometry><box><size>5.0 3.8 2.8</size></box></geometry>
+        </collision>
+        <collision name="porch_collision">
+          <pose>0 -2.45 0.15 0 0 0</pose>
+          <geometry><box><size>2.1 1.3 0.30</size></box></geometry>
+        </collision>
+        <visual name="walls">
+          <pose>0 0 1.4 0 0 0</pose>
+          <geometry><box><size>5.0 3.8 2.8</size></box></geometry>
+          <material>
+            <ambient>0.84 0.76 0.66 1</ambient>
+            <diffuse>0.86 0.78 0.68 1</diffuse>
+          </material>
+        </visual>
+        <visual name="roof">
+          <pose>0 0 2.95 0 0 0</pose>
+          <geometry><box><size>5.6 4.4 0.40</size></box></geometry>
+          <material>
+            <ambient>0.40 0.18 0.14 1</ambient>
+            <diffuse>0.52 0.24 0.18 1</diffuse>
+          </material>
+        </visual>
+        <visual name="door">
+          <pose>0 -1.94 0.95 0 0 0</pose>
+          <geometry><box><size>0.9 0.08 1.9</size></box></geometry>
+          <material><ambient>0.30 0.20 0.12 1</ambient></material>
+        </visual>
+        <visual name="window_left">
+          <pose>-1.3 -1.92 1.35 0 0 0</pose>
+          <geometry><box><size>0.8 0.05 0.7</size></box></geometry>
+          <material><ambient>0.20 0.30 0.40 1</ambient></material>
+        </visual>
+        <visual name="window_right">
+          <pose>1.3 -1.92 1.35 0 0 0</pose>
+          <geometry><box><size>0.8 0.05 0.7</size></box></geometry>
+          <material><ambient>0.20 0.30 0.40 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Realistic house B -->
+    <model name="house_B">
+      <static>true</static>
+      <pose>-10 11 0 0 0 0</pose>
+      <link name="link">
+        <collision name="base_collision">
+          <pose>0 0 1.35 0 0 0</pose>
+          <geometry><box><size>4.8 3.6 2.7</size></box></geometry>
+        </collision>
+        <collision name="porch_collision">
+          <pose>0 -2.35 0.15 0 0 0</pose>
+          <geometry><box><size>1.8 1.1 0.30</size></box></geometry>
+        </collision>
+        <visual name="walls">
+          <pose>0 0 1.35 0 0 0</pose>
+          <geometry><box><size>4.8 3.6 2.7</size></box></geometry>
+          <material>
+            <ambient>0.74 0.80 0.86 1</ambient>
+            <diffuse>0.70 0.78 0.86 1</diffuse>
+          </material>
+        </visual>
+        <visual name="roof">
+          <pose>0 0 2.84 0 0 0</pose>
+          <geometry><box><size>5.3 4.1 0.38</size></box></geometry>
+          <material>
+            <ambient>0.20 0.24 0.32 1</ambient>
+            <diffuse>0.28 0.32 0.42 1</diffuse>
+          </material>
+        </visual>
+        <visual name="door">
+          <pose>0 -1.83 0.92 0 0 0</pose>
+          <geometry><box><size>0.88 0.08 1.85</size></box></geometry>
+          <material><ambient>0.28 0.18 0.10 1</ambient></material>
+        </visual>
+        <visual name="window_left">
+          <pose>-1.2 -1.81 1.30 0 0 0</pose>
+          <geometry><box><size>0.75 0.05 0.65</size></box></geometry>
+          <material><ambient>0.18 0.30 0.44 1</ambient></material>
+        </visual>
+        <visual name="window_right">
+          <pose>1.2 -1.81 1.30 0 0 0</pose>
+          <geometry><box><size>0.75 0.05 0.65</size></box></geometry>
+          <material><ambient>0.18 0.30 0.44 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Realistic house C -->
+    <model name="house_C">
+      <static>true</static>
+      <pose>10 3 0 0 0 0</pose>
+      <link name="link">
+        <collision name="base_collision">
+          <pose>0 0 1.30 0 0 0</pose>
+          <geometry><box><size>4.6 3.4 2.6</size></box></geometry>
+        </collision>
+        <collision name="porch_collision">
+          <pose>0 -2.20 0.13 0 0 0</pose>
+          <geometry><box><size>1.8 1.0 0.26</size></box></geometry>
+        </collision>
+        <visual name="walls">
+          <pose>0 0 1.30 0 0 0</pose>
+          <geometry><box><size>4.6 3.4 2.6</size></box></geometry>
+          <material>
+            <ambient>0.74 0.82 0.70 1</ambient>
+            <diffuse>0.72 0.84 0.68 1</diffuse>
+          </material>
+        </visual>
+        <visual name="roof">
+          <pose>0 0 2.73 0 0 0</pose>
+          <geometry><box><size>5.1 3.9 0.36</size></box></geometry>
+          <material>
+            <ambient>0.32 0.20 0.12 1</ambient>
+            <diffuse>0.42 0.26 0.16 1</diffuse>
+          </material>
+        </visual>
+        <visual name="door">
+          <pose>0 -1.72 0.90 0 0 0</pose>
+          <geometry><box><size>0.85 0.08 1.8</size></box></geometry>
+          <material><ambient>0.30 0.18 0.08 1</ambient></material>
+        </visual>
+        <visual name="window_left">
+          <pose>-1.05 -1.70 1.25 0 0 0</pose>
+          <geometry><box><size>0.70 0.05 0.60</size></box></geometry>
+          <material><ambient>0.15 0.28 0.40 1</ambient></material>
+        </visual>
+        <visual name="window_right">
+          <pose>1.05 -1.70 1.25 0 0 0</pose>
+          <geometry><box><size>0.70 0.05 0.60</size></box></geometry>
+          <material><ambient>0.15 0.28 0.40 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Realistic house D -->
+    <model name="house_D">
+      <static>true</static>
+      <pose>-10 3 0 0 0 0</pose>
+      <link name="link">
+        <collision name="base_collision">
+          <pose>0 0 1.30 0 0 0</pose>
+          <geometry><box><size>4.6 3.4 2.6</size></box></geometry>
+        </collision>
+        <collision name="porch_collision">
+          <pose>0 -2.20 0.13 0 0 0</pose>
+          <geometry><box><size>1.8 1.0 0.26</size></box></geometry>
+        </collision>
+        <visual name="walls">
+          <pose>0 0 1.30 0 0 0</pose>
+          <geometry><box><size>4.6 3.4 2.6</size></box></geometry>
+          <material>
+            <ambient>0.80 0.74 0.66 1</ambient>
+            <diffuse>0.84 0.76 0.68 1</diffuse>
+          </material>
+        </visual>
+        <visual name="roof">
+          <pose>0 0 2.73 0 0 0</pose>
+          <geometry><box><size>5.1 3.9 0.36</size></box></geometry>
+          <material>
+            <ambient>0.24 0.20 0.30 1</ambient>
+            <diffuse>0.34 0.28 0.40 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Realistic house E -->
+    <model name="house_E">
+      <static>true</static>
+      <pose>10 -5 0 0 0 0</pose>
+      <link name="link">
+        <collision name="base_collision">
+          <pose>0 0 1.25 0 0 0</pose>
+          <geometry><box><size>4.2 3.2 2.5</size></box></geometry>
+        </collision>
+        <collision name="porch_collision">
+          <pose>0 -2.05 0.12 0 0 0</pose>
+          <geometry><box><size>1.6 0.9 0.24</size></box></geometry>
+        </collision>
+        <visual name="walls">
+          <pose>0 0 1.25 0 0 0</pose>
+          <geometry><box><size>4.2 3.2 2.5</size></box></geometry>
+          <material>
+            <ambient>0.76 0.86 0.78 1</ambient>
+            <diffuse>0.74 0.88 0.76 1</diffuse>
+          </material>
+        </visual>
+        <visual name="roof">
+          <pose>0 0 2.62 0 0 0</pose>
+          <geometry><box><size>4.7 3.7 0.34</size></box></geometry>
+          <material>
+            <ambient>0.30 0.16 0.12 1</ambient>
+            <diffuse>0.42 0.22 0.16 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Realistic house F -->
+    <model name="house_F">
+      <static>true</static>
+      <pose>-10 -5 0 0 0 0</pose>
+      <link name="link">
+        <collision name="base_collision">
+          <pose>0 0 1.25 0 0 0</pose>
+          <geometry><box><size>4.2 3.2 2.5</size></box></geometry>
+        </collision>
+        <collision name="porch_collision">
+          <pose>0 -2.05 0.12 0 0 0</pose>
+          <geometry><box><size>1.6 0.9 0.24</size></box></geometry>
+        </collision>
+        <visual name="walls">
+          <pose>0 0 1.25 0 0 0</pose>
+          <geometry><box><size>4.2 3.2 2.5</size></box></geometry>
+          <material>
+            <ambient>0.72 0.76 0.88 1</ambient>
+            <diffuse>0.70 0.78 0.90 1</diffuse>
+          </material>
+        </visual>
+        <visual name="roof">
+          <pose>0 0 2.62 0 0 0</pose>
+          <geometry><box><size>4.7 3.7 0.34</size></box></geometry>
+          <material>
+            <ambient>0.18 0.20 0.30 1</ambient>
+            <diffuse>0.24 0.28 0.42 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Trees -->
+    <model name="tree_1">
+      <static>true</static>
+      <pose>-4 13 0 0 0 0</pose>
+      <link name="link">
+        <collision name="trunk_collision">
+          <pose>0 0 0.9 0 0 0</pose>
+          <geometry><cylinder><radius>0.18</radius><length>1.8</length></cylinder></geometry>
+        </collision>
+        <visual name="trunk_visual">
+          <pose>0 0 0.9 0 0 0</pose>
+          <geometry><cylinder><radius>0.18</radius><length>1.8</length></cylinder></geometry>
+          <material><ambient>0.35 0.22 0.10 1</ambient></material>
+        </visual>
+        <collision name="crown_collision">
+          <pose>0 0 2.35 0 0 0</pose>
+          <geometry><sphere><radius>0.95</radius></sphere></geometry>
+        </collision>
+        <visual name="crown_visual">
+          <pose>0 0 2.35 0 0 0</pose>
+          <geometry><sphere><radius>0.95</radius></sphere></geometry>
+          <material><ambient>0.16 0.48 0.16 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="tree_2">
+      <static>true</static>
+      <pose>4 13 0 0 0 0</pose>
+      <link name="link">
+        <collision name="trunk_collision">
+          <pose>0 0 0.9 0 0 0</pose>
+          <geometry><cylinder><radius>0.18</radius><length>1.8</length></cylinder></geometry>
+        </collision>
+        <visual name="trunk_visual">
+          <pose>0 0 0.9 0 0 0</pose>
+          <geometry><cylinder><radius>0.18</radius><length>1.8</length></cylinder></geometry>
+          <material><ambient>0.35 0.22 0.10 1</ambient></material>
+        </visual>
+        <collision name="crown_collision">
+          <pose>0 0 2.35 0 0 0</pose>
+          <geometry><sphere><radius>0.95</radius></sphere></geometry>
+        </collision>
+        <visual name="crown_visual">
+          <pose>0 0 2.35 0 0 0</pose>
+          <geometry><sphere><radius>0.95</radius></sphere></geometry>
+          <material><ambient>0.16 0.48 0.16 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Street lights -->
+    <model name="street_light_west">
+      <static>true</static>
+      <pose>-6 10.8 0 0 0 0</pose>
+      <link name="link">
+        <collision name="pole_collision">
+          <pose>0 0 1.4 0 0 0</pose>
+          <geometry><cylinder><radius>0.07</radius><length>2.8</length></cylinder></geometry>
+        </collision>
+        <visual name="pole_visual">
+          <pose>0 0 1.4 0 0 0</pose>
+          <geometry><cylinder><radius>0.07</radius><length>2.8</length></cylinder></geometry>
+          <material><ambient>0.35 0.35 0.35 1</ambient></material>
+        </visual>
+        <visual name="lamp_visual">
+          <pose>0 0 2.9 0 0 0</pose>
+          <geometry><sphere><radius>0.15</radius></sphere></geometry>
+          <material><ambient>0.95 0.95 0.75 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="street_light_east">
+      <static>true</static>
+      <pose>6 10.8 0 0 0 0</pose>
+      <link name="link">
+        <collision name="pole_collision">
+          <pose>0 0 1.4 0 0 0</pose>
+          <geometry><cylinder><radius>0.07</radius><length>2.8</length></cylinder></geometry>
+        </collision>
+        <visual name="pole_visual">
+          <pose>0 0 1.4 0 0 0</pose>
+          <geometry><cylinder><radius>0.07</radius><length>2.8</length></cylinder></geometry>
+          <material><ambient>0.35 0.35 0.35 1</ambient></material>
+        </visual>
+        <visual name="lamp_visual">
+          <pose>0 0 2.9 0 0 0</pose>
+          <geometry><sphere><radius>0.15</radius></sphere></geometry>
+          <material><ambient>0.95 0.95 0.75 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Field boundary -->
+    <model name="boundary_north">
+      <static>true</static>
+      <pose>0 16 0 0 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>36 0.2 1.0</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>36 0.2 1.0</size></box></geometry></visual>
+      </link>
+    </model>
+    <model name="boundary_south">
+      <static>true</static>
+      <pose>0 -8 0 0 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>36 0.2 1.0</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>36 0.2 1.0</size></box></geometry></visual>
+      </link>
+    </model>
+    <model name="boundary_east">
+      <static>true</static>
+      <pose>18 4 0 0 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>0.2 24 1.0</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>0.2 24 1.0</size></box></geometry></visual>
+      </link>
+    </model>
+    <model name="boundary_west">
+      <static>true</static>
+      <pose>-18 4 0 0 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>0.2 24 1.0</size></box></geometry></collision>
+        <visual name="visual"><geometry><box><size>0.2 24 1.0</size></box></geometry></visual>
+      </link>
+    </model>
+  </world>
+</sdf>
